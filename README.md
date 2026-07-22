@@ -1,74 +1,89 @@
-# React + TypeScript + Vite
+# KOPRI PC PMII Mamuju - Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)](https://reactjs.org/)
+[![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 
-Currently, two official plugins are available:
+Website landing page informasi dan advokasi untuk **Korps PMII Putri (KOPRI) Cabang Mamuju** yang berfokus pada perlindungan perempuan dan anak. Website ini mencerminkan keberanian, keamanan, dan profesionalisme sebagai ruang aman bagi para korban.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌟 Slogan Utama
+> **"LAWAN, SUARAKAN, PULIHKAN!"**
 
-## React Compiler
+## ✨ Fitur Utama
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Emergency Hub**: Akses cepat untuk pengaduan aman (Hotline WhatsApp, Email `kopripmiiberjaya@gmail.com`).
+- **Pendampingan Holistik**: Informasi detail tentang pendampingan hukum, psikologis, dan penyediaan shelter.
+- **Edukasi & Berita**: Katalog artikel dan berita terbaru dari KOPRI PC PMII Mamuju.
+- **Galeri Anggota**: Menampilkan struktur anggota pengurus.
+- **Privasi Terjaga**: Sistem yang didesain menghargai privasi dan menjamin kerahasiaan korban, tanpa tracker yang melacak pengguna secara invasif.
 
-## Expanding the ESLint configuration
+## 🛠️ Teknologi yang Digunakan
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Proyek ini dibangun menggunakan modern web technologies untuk memastikan performa yang cepat dan pengalaman pengguna yang luar biasa:
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **Framework**: [React 18+](https://react.dev/) + [Vite](https://vitejs.dev/)
+- **Bahasa**: [TypeScript](https://www.typescriptlang.org/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/) (dengan warna primer `#1d376a` dan sekunder `#eecf1f`)
+- **Animasi**: [Framer Motion](https://www.framer.com/motion/)
+- **Ikon**: [Lucide React](https://lucide.dev/)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🚀 Panduan Instalasi dan Menjalankan Proyek
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Ikuti langkah-langkah di bawah ini untuk menjalankan proyek secara lokal.
+
+### Persyaratan Sistem
+- [Node.js](https://nodejs.org/) (versi 18 ke atas direkomendasikan)
+- [npm](https://www.npmjs.com/) / [yarn](https://yarnpkg.com/) / [pnpm](https://pnpm.io/)
+
+### Langkah-langkah
+1. **Clone repository ini:**
+   ```bash
+   git clone <url-repository>
+   ```
+
+2. **Masuk ke direktori proyek:**
+   ```bash
+   cd pmii-mamuju
+   ```
+
+3. **Install dependensi:**
+   ```bash
+   npm install
+   # atau menggunakan pnpm:
+   pnpm install
+   ```
+
+4. **Jalankan development server:**
+   ```bash
+   npm run dev
+   # atau menggunakan pnpm:
+   pnpm run dev
+   ```
+
+5. Buka browser dan akses alamat `http://localhost:5173/`.
+
+## 📦 Build untuk Produksi
+
+Untuk menghasilkan build produksi yang telah dioptimalkan:
+
+```bash
+npm run build
+# atau menggunakan pnpm:
+pnpm run build
 ```
+File build akan tersedia di folder `dist/` dan siap di-deploy ke Vercel, Netlify, atau layanan hosting lainnya.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🎨 Design System
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Proyek ini menggunakan panduan warna yang telah ditetapkan untuk mencerminkan identitas KOPRI PMII:
+- **Primary Color:** `#1d376a` (Deep Blue) - Digunakan untuk Navbar, Footer, dan Text Heading.
+- **Secondary Color:** `#eecf1f` (Golden Yellow) - Digunakan untuk Call-to-Action (CTA), Tombol Hotline, dan aksen penting.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-# pmii-pkc-sulbar
+## 🛡️ Standar Kualitas
+- **Performa Tinggi:** Target Lighthouse Score > 95.
+- **Responsif:** Mobile-first design, memastikan akses mudah di smartphone dalam kondisi darurat.
+- **Optimasi Aset:** Format gambar menggunakan webp/avif, dan sistem *lazy-loading* untuk galeri.
+
+---
+*Dibangun dengan ❤️ untuk KOPRI PC PMII Mamuju.*
